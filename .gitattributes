@@ -1,0 +1,2 @@
+* text=auto
+examples/approved/*.txt text eol=lf

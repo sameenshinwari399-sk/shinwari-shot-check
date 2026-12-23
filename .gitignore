@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.local.json
+/examples/work/
+/work/
+/approved/
+*.mp4
+*.mov
+*.wav
+*.mkv
+*.webm
+*.exr
+.env

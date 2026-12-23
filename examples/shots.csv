@@ -1,0 +1,5 @@
+shot,first,end,layer,state,approved,candidate,priority,fix,test,failed_tests,inputs,notes
+S01,0,48,picture,keep,approved/dawn.txt,,,,,,,Opening
+S02,48,96,picture,patch,approved/bridge.txt,work/bridge_v2.mp4,P1,Stabilize the railing,No shimmer during the push,0,,
+S02,48,96,sound,new,,work/steps.wav,P0,Sync the footstep,Impact at frame 62,2,,
+S03,96,144,picture,new,,work/sunset.mp4,P3,Try a longer lens,Keep the tower in frame,0,,
